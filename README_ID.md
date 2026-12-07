@@ -1,4 +1,7 @@
-![MRVL App Project](assets/banner.jpg)
+<img width="3168" height="1344" alt="29804" src="https://github.com/user-attachments/assets/4c23a427-0419-4d9f-9c97-d0b614efacfe" />
+
+
+
 
 🌐 **Bahasa:** [English](./README.md) • [Bahasa Indonesia](./README_ID.md) • 📦 **[Unduh Rilis](https://github.com/veLbin67/MRVL-App-Project/releases)**
 
