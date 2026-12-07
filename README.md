@@ -7,7 +7,7 @@
 
 # MRVL App Project — Lightweight Native Android Utilities
 
-[![Releases](https://img.shields.io/github/v/release/veLbin67/MRVL-App-Project?label=Latest%20Release&style=flat-square&color=5D85C6)](https://github.com/veLbin67/MRVL-App-Project/releases)
+[![Releases](https://img.shields.io/badge/Releases-4%20Apps%20%E2%80%A2%20v1.0-238636?style=flat-square)](https://github.com/veLbin67/MRVL-App-Project/releases)
 ![Android](https://img.shields.io/badge/Android-11--17%20(SDK%2030%2B)-10B981?style=flat-square)
 ![Stack](https://img.shields.io/badge/Build-Pure%20Native%20SDK%20(Zero%20Bloat)-222432?style=flat-square)
 [![Donate](https://img.shields.io/badge/Donate-Tako.id-F59E0B?style=flat-square)](https://tako.id/Aivel/gift)
