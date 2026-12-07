@@ -7,7 +7,7 @@
 
 # MRVL App Project — Koleksi Utilitas Android Ringan
 
-[![Releases](https://img.shields.io/github/v/release/veLbin67/MRVL-App-Project?label=Rilis%20Terbaru&style=flat-square&color=5D85C6)](https://github.com/veLbin67/MRVL-App-Project/releases)
+[![Rilis](https://img.shields.io/badge/Rilis-4%20Aplikasi%20%E2%80%A2%20v1.0-238636?style=flat-square)](https://github.com/veLbin67/MRVL-App-Project/releases)
 ![Android](https://img.shields.io/badge/Android-11--17%20(SDK%2030%2B)-10B981?style=flat-square)
 ![Stack](https://img.shields.io/badge/Build-Pure%20Native%20SDK%20(Tanpa%20Bloat)-222432?style=flat-square)
 [![Donate](https://img.shields.io/badge/Donasi-Tako.id-F59E0B?style=flat-square)](https://tako.id/Aivel/gift)
